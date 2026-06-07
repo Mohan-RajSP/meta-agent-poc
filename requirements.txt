@@ -1,0 +1,9 @@
+langchain
+langchain-google-vertexai
+google-cloud-aiplatform
+anthropic
+langgraph
+langchain-mcp-adapters
+mcp
+python-dotenv
+
